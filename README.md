@@ -16,6 +16,6 @@ I study Computer Systems Engineering at Al-Azhar University in Gaza. I build too
 
 - **Languages:** TypeScript, Python, Dart, C#
 - **Web & mobile:** React, Node.js, Flutter
-- **Data & GIS:** PostgreSQL, Supabase, PostGIS
+- **Data:** PostgreSQL, Supabase
 - **Embedded & robotics:** ESP32, Arduino, PictoBlox
-- **Everyday:** Linux, Git, Codex, Claude Code
+- **Everyday:** Git, Codex, Claude Code
