@@ -49,9 +49,14 @@
 
 ### About
 
-Engineering student at **Al-Azhar University – Gaza**, engineering modern full-stack systems, fluid mobile experiences, and autonomous AI agents.
+I study Computer Systems Engineering at **Al-Azhar University in Gaza**. I build tools for Arabic-speaking learners and coach a student robotics team.
 
-Currently architecting **[Evidens Clinic AI](https://github.com/anasashqar/-evidens-clinic-bot)** — an automated healthcare assistant streamlining clinical scheduling and operational workflows.
+### Selected projects
+
+- [Nabrah](https://github.com/anasashqar/dyslexia-arabic-reading) — Arabic reading practice based on the words a child finds difficult.
+- [Team Nibras](https://github.com/anasashqar/anas-alashqar) — The website documenting our robotics project in Gaza.
+- [Power Meter](https://github.com/anasashqar/power-meter) — Power use and cost estimates in the Windows taskbar.
+- [TickTick Widget](https://github.com/anasashqar/ticktick-widget) — A Windows desktop view of upcoming tasks.
 
 </td>
 <td width="44%" valign="top">
