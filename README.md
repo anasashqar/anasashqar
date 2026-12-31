@@ -14,4 +14,8 @@ I study Computer Systems Engineering at Al-Azhar University in Gaza. I build too
 
 ## Tools I use
 
-TypeScript, Python, React, Flutter, Node.js, PostgreSQL, Supabase, Linux.
+- **Languages:** TypeScript, Python, Dart, C#
+- **Web & mobile:** React, Node.js, Flutter
+- **Data & GIS:** PostgreSQL, Supabase, PostGIS
+- **Embedded & robotics:** ESP32, Arduino, PictoBlox
+- **Everyday:** Linux, Git, Codex, Claude Code
