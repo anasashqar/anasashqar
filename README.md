@@ -1,6 +1,6 @@
 # Anas Alashqar
 
-I study Computer Systems Engineering at Al-Azhar University in Gaza. I build tools for Arabic-speaking learners and coach a student robotics team.
+Full-stack & GIS developer and STEM mentor from Gaza. I study Computer Systems Engineering at Al-Azhar University, build software for clients and local communities, and coach student robotics teams. My project Naqaa won 1st place at the CEDARE Environmental Innovation Award 2026.
 
 [Website](https://anas-alashqar.pages.dev) · [LinkedIn](https://www.linkedin.com/in/anasalashqar06/) · [Instagram](https://instagram.com/anas.alashqar06)
 
